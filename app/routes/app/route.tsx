@@ -5,12 +5,14 @@ import { AppProvider } from "@shopify/shopify-app-remix/react";
 import { NavMenu } from "@shopify/app-bridge-react";
 import polarisStyles from "@shopify/polaris/build/esm/styles.css?url";
 import { authenticate } from "app/shopify.server";
-
+import { setUpStore } from "app/services/setup";
+import db from "app/db.server";
 
 export const links = () => [{ rel: "stylesheet", href: polarisStyles }];
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
-  await authenticate.admin(request);
+  const context = await authenticate.admin(request);
+  await setUpStore(db, context);
 
   return { apiKey: process.env.SHOPIFY_API_KEY || "" };
 };
@@ -24,6 +26,7 @@ export default function App() {
         <Link to="/app" rel="home">
           Home
         </Link>
+        <Link to="/app/addRule">rule</Link>
       </NavMenu>
       <Outlet />
     </AppProvider>

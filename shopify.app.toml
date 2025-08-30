@@ -3,7 +3,7 @@
 client_id = "c3bbf6980d58e79fcf9e486eea6686db"
 name = "shipping-discounts"
 handle = "shipping-discounts-64"
-application_url = "https://connections-appeared-suffered-camp.trycloudflare.com"
+application_url = "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com"
 embedded = true
 
 [build]
@@ -23,10 +23,10 @@ api_version = "2025-07"
 
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
-scopes = "write_products"
+scopes = "write_products, write_discounts"
 
 [auth]
-redirect_urls = ["https://connections-appeared-suffered-camp.trycloudflare.com/auth/callback", "https://connections-appeared-suffered-camp.trycloudflare.com/auth/shopify/callback", "https://connections-appeared-suffered-camp.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/auth/callback", "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/auth/shopify/callback", "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false
