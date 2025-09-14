@@ -1,5 +1,18 @@
-import { Page } from "@shopify/polaris";
+import { Divider, Page } from "@shopify/polaris";
+import { useRuleForm } from "./hooks";
+import DiscountSettings from "./components/DiscountSettings";
 
 export default function Rule() {
-  return <Page>singular rule page</Page>;
+  const form = useRuleForm();
+
+  return (
+    <>
+      <Page title="Add Rule" backAction={{ url: "/app" }}>
+        <DiscountSettings form={form} />
+        <br />
+        <br />
+        <Divider />
+      </Page>
+    </>
+  );
 }

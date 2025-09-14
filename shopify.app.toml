@@ -3,11 +3,10 @@
 client_id = "c3bbf6980d58e79fcf9e486eea6686db"
 name = "shipping-discounts"
 handle = "shipping-discounts-64"
-application_url = "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com"
+application_url = "https://rely-apparently-musical-capitol.trycloudflare.com"
 embedded = true
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true
 
 [webhooks]
@@ -26,7 +25,7 @@ api_version = "2025-07"
 scopes = "write_products, write_discounts"
 
 [auth]
-redirect_urls = ["https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/auth/callback", "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/auth/shopify/callback", "https://acrobat-thumbnails-qui-gratuit.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://rely-apparently-musical-capitol.trycloudflare.com/auth/callback", "https://rely-apparently-musical-capitol.trycloudflare.com/auth/shopify/callback", "https://rely-apparently-musical-capitol.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false

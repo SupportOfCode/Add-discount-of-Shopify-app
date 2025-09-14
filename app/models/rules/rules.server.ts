@@ -25,6 +25,8 @@ export async function getDiscountRule(
   }
 }
 
+export type DiscountRule = Awaited<ReturnType<typeof createdDiscountRule>>;
+
 export async function createdDiscountRule(
   prismaArgs: Prisma.DiscountRulesCreateArgs<DefaultArgs>,
   db: PrismaClient,
